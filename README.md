@@ -5,7 +5,7 @@ brute-force attack, investigated a SIEM-style alert, wrote a threshold
 detection rule, identified C2 beaconing in network traffic, ordered
 containment steps, and documented the incident.
 
-**Try the interactive lab:** https://muse.ai/s/soc-detection-lab-xtk736jrpxg2xj/fIFwZOGuUobj0iZbGDQr8ICV0gWCfw0rwdMCIwTY3Bk
+ https://muse.ai/s/soc-detection-lab-xtk736jrpxg2xj/fIFwZOGuUobj0iZbGDQr8ICV0gWCfw0rwdMCIwTY3Bk
 
 
 > **Lab work, simulated data.** Every log line, IP, user, and host here is
