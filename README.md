@@ -73,10 +73,4 @@ Wazuh, Splunk, Microsoft Sentinel, and Elastic all run the same core loop
 practised here: collect logs → fire an alert → investigate → write a rule
 so you catch it faster next time. Learn the loop once; the tool is just
 buttons.
-
-## Next step (real home lab)
-
-Recreate this loop for real in a free home lab — Wazuh (free) or Splunk
-Free pointed at my own VMs, trigger failed logins myself, and make the
-Lab 3 rule fire for real. That turns "simulated lab" into "home lab
 project", with this rule and incident-note format as the proof.
